@@ -13,3 +13,5 @@ Merge to `develop` branch
 - All approval (3 reviewers)
 - Mention in slack when creating pull request
 - Meaningful PR (What, Why, How), providing context to reviewer
+
+https://conventionalcomments.org/
