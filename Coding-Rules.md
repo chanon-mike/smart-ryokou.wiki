@@ -8,3 +8,8 @@ Merge to `develop` branch
 - `bugfix` is for fixing a bug
 - `experimental` is for experimenting outside of an issue/ticket
 
+# Reviewing
+
+- All approval (3 reviewers)
+- Mention in slack when creating pull request
+- Meaningful PR (What, Why, How), providing context to reviewer
